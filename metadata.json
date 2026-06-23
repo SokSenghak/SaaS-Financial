@@ -1,0 +1,6 @@
+{
+  "name": "SaaS Financial Analytics Dashboard",
+  "description": "An ultra-modern, enterprise-grade financial analytics dashboard inspired by Stripe and Vercel. Features interactive charts, payment schedules, spending analytics, custom invoices, and real-time AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
